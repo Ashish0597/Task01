@@ -1,0 +1,325 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-image: url(/bg-img.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+}
+
+/* navbar */
+
+.navbar {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.logo .logotext {
+  font-size: 52px;
+  font-weight: 400;
+  font-family: serif;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.links li {
+  list-style: none;
+}
+
+.links li a {
+  text-decoration: none;
+  color: #222;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.icons {
+  font-size: 25px;
+  color: rgba(0, 0, 0, 0.523);
+  font-weight: 100;
+  justify-content: space-between;
+}
+
+.icons .bag-wrapper {
+  display: flex;
+  gap: 20px;
+}
+/* navbar end */
+
+
+/*main*/
+
+.main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* left  */
+.left {
+  width: 50%;
+  height: 100%;
+}
+
+.lefttop {
+  display: flex;
+  align-items: center;
+  margin-left: 25%;
+  gap: 10px;
+}
+
+.leftimg {
+  width: 30px;
+}
+
+.lefttop span {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #7b8168;
+  font-family: sans-serif;
+}
+
+.lefth {
+  margin-left: 25%;
+  font-size: 80px;
+  font-weight: 300;
+  line-height: 70px;
+}
+
+.leftp {
+  margin: 0% 25%;
+  font-size: 15px;
+  font-weight: 100;
+  color: gray;
+}
+
+.colors {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: 25%;
+  margin-top: 10px;
+}
+
+.colors .colorh {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.color-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.green {
+  background-color: #7d8569;
+}
+
+.cream {
+  background-color: #e6d7c4;
+}
+
+.pink {
+  background-color: #e5b2b2;
+}
+
+.detailh {
+  margin-left: 25%;
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.detailp {
+  margin: 0% 25%;
+  font-size: 15px;
+  font-weight: 100;
+  color: gray;
+}
+
+.features {
+  display: flex;
+  margin-left: 25%;
+  margin-top: 30px;
+  align-items: center;
+  gap: 80px;
+}
+
+.iconh {
+  font-size: 15px;
+  font-weight: 400;
+  color: rgb(56, 53, 53);
+  margin-top: 5px;
+}
+
+.icon1 {
+  font-size: 30px;
+  background-color: #e6e3d9;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* end */
+
+
+
+
+
+
+
+/* right */
+
+
+.right {
+  display: flex;         
+  flex-direction: column;
+  padding: 20px;         
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.vertical-text {
+  position: absolute;
+  font-family: sans-serif;
+  font-size: 25px;
+  top: 35%;
+  left: -100px;
+  transform: rotate(-90deg);
+}
+.vertical-line {
+  position: absolute;
+  width: 8%;
+  border: 2px solid #5f654e;
+  top: 55%;
+  left: -42px;
+  transform: rotate(-90deg);
+}
+
+.rightimg{
+  position: relative;
+  flex: 1;
+}
+
+.rightimg img{
+  object-fit: cover;
+  height: 70vh;
+  border-radius: 20px;
+  width: 80%;
+}
+
+.price{
+  position: absolute;
+  width: fit-content;
+  font-size: 12px;
+  font-family: sans-serif;
+  font-weight: 600;
+  background-color: white;
+  padding: 10px 20px 10px 20px;
+  border-radius: 30px;
+  top: 2%;
+  left: 10px;
+  z-index: 200;
+}
+
+.rating{
+  position: absolute;
+  width: fit-content;
+  font-size: 12px;
+  font-family: sans-serif;
+  font-weight: 600;
+  background-color: white;
+  padding: 10px 20px 10px 20px;
+  border-radius: 30px;
+  top: 2%;
+  left: 50%;
+  z-index: 200;
+}
+
+
+.bag-btn{
+    position: absolute;
+    width: 120px;
+    height:120px;
+    background-color: #5f654e;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    bottom: 7%;
+    left: 60%;
+}
+
+.trust-bar{
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  background-color: #5f654e61;
+  border-radius: 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 65%;
+  padding: 12px;
+}
+
+.trust-item{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+
+
+
+
+
+
+
+.img-section {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  width: 100%;
+  
+}
+
+.thumbnails {
+  margin-right: 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border 0.2s;
+}
+
+.thumb.active,
+.thumb:hover {
+  border: 2px solid #5f654e;
+}
